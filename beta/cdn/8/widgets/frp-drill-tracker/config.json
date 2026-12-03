@@ -1,0 +1,5 @@
+{
+  "client": "bnsf",
+  "facilityCodeField": "facility_code",
+  "facilityNameField": "facility_name"
+}
