@@ -1389,7 +1389,8 @@
         "adminUrl": "https://script.google.com/macros/s/AKfycbz706GaoxSsHWs1VBREoNSJy_5KaNCaea0V95gq_D6hODR3YtNWjgi4t7a0HCjpwbhc/exec",
         "plansUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/0",
         "creditsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/1",
-        "leadsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/2"
+        "leadsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/2",
+        "droneUrl": "https://drone.whitewaterrescue.com"
       },
       "useDataSources": [
         {
@@ -1481,7 +1482,8 @@
         "adminUrl": "https://script.google.com/macros/s/AKfycbz706GaoxSsHWs1VBREoNSJy_5KaNCaea0V95gq_D6hODR3YtNWjgi4t7a0HCjpwbhc/exec",
         "plansUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/0",
         "creditsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/1",
-        "leadsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/2"
+        "leadsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/2",
+        "droneUrl": "https://drone.whitewaterrescue.com"
       },
       "useDataSources": [
         {
@@ -1510,7 +1512,8 @@
         "facilitiesUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/BNSF_FRPs_2025/FeatureServer/12",
         "plansUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/0",
         "creditsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/1",
-        "leadsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/2"
+        "leadsUrl": "https://services6.arcgis.com/Ji79lWGR5B33LhY7/arcgis/rest/services/WRI_FRP_Drill_Tracker/FeatureServer/2",
+        "droneUrl": "https://drone.whitewaterrescue.com"
       },
       "useDataSources": [
         {
